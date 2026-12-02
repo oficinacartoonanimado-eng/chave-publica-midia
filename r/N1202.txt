@@ -1,0 +1,13 @@
+Um dos maiores bancos da Europa pôs uma moeda digital dentro de um app de pagamento. Em cerca de um mês, cem mil pessoas ativaram. Mas o dinheiro dentro dela cresceu por outro motivo.
+
+Foi em Hong Kong. Em vinte e três de outubro, o HSBC lançou a RedCoin dentro do PayMe, um app de pagamento com três milhões e trezentos mil usuários.
+
+A RedCoin é uma stablecoin: uma moeda digital feita para valer um dólar de Hong Kong. É como a ficha da festa junina: você troca o dinheiro pela ficha, um por um, e alguém guarda o dinheiro. Aqui, quem guarda é o banco, e a lei de Hong Kong exige que a reserva fique separada.
+
+É como se o seu banco criasse um real em forma de ficha digital e colocasse dentro do app onde você faz Pix. Em Hong Kong, ela já paga em mais de cem mil lojas.
+
+O detalhe: cem mil são só uns três por cento dos usuários do app. E o dinheiro na RedCoin disparou em novembro, puxado pela semana em que ela passou a servir para entrar num fundo do banco. O salto veio da aplicação, não do pagamento.
+
+Lição: moeda digital de banco é o mesmo valor num formato novo, e vale o que vale a reserva de quem guarda. Se o seu banco lançasse uma ficha assim, o que mudaria para você?
+
+Chave Pública: DeFi explicado, do zero.
