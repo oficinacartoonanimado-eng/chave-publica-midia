@@ -1,0 +1,13 @@
+Um saldo de uma moeda só apareceu como duzentos e sessenta e oito milhões. Era falso. Mesmo assim, do outro lado de uma ponte, saíram moedas de verdade.
+
+Foi na quarta-feira, dois de dezembro, na rede própria da moeda ApeCoin. Pense na rede como o banco onde essa moeda circula. Uma falha no código que faz o saldo render sozinho deixou o saldo de uma moeda inflar até cerca de duzentos e sessenta e oito milhões.
+
+Depois, cento e trinta e oito milhões foram mandados pela ponte oficial. Ponte é o caminho que leva moedas de uma rede para outra. Do outro lado, saiu a mesma quantidade em moedas reais, de um cofre onde as pessoas deixam ApeCoin para render.
+
+Pense em duas agências do mesmo banco. Uma avisa: esse cliente tem tanto. A outra paga em dinheiro vivo, sem perguntar de onde o saldo veio. Se a primeira foi enganada, quem perde é o caixa da segunda.
+
+O detalhe: o saldo falso nasceu na rede de origem, e a ponte aceitou esse saldo como verdadeiro. Assim, saíram cerca de nove vírgula nove milhões de dólares em moedas reais. Depois disso, a rede da ApeCoin foi parada.
+
+Lição: uma ponte entre redes é tão segura quanto o lado mais fraco que ela liga. E fica a pergunta: quem deveria conferir esse saldo, a rede que criou ou a ponte que pagou?
+
+Chave Pública: DeFi explicado, do zero.
