@@ -1,0 +1,15 @@
+Imagine a tabela Fipe dizendo que o seu carro usado vale dois bilhões de dólares. Parece piada. Mas um aplicativo de cripto acreditou num preço falso assim e emprestou dinheiro de verdade.
+
+Foi na quinta-feira, três de dezembro, no mercado de empréstimo do Hydration, um aplicativo de cripto. Lá, você deixa uma moeda guardada como garantia e pega outra emprestada.
+
+Funciona como o empréstimo com o carro de garantia. O banco olha a tabela Fipe para saber quanto o carro vale e quanto pode emprestar. No aplicativo, quem faz o papel da tabela é um informante de preço. Em cripto, ele se chama oráculo.
+
+Foi isso que o oráculo recebeu: uma moeda digital valendo dois bilhões. Com só um centésimo dela, a garantia passou a valer uns vinte milhões de dólares, no papel.
+
+Vieram dezenove empréstimos seguidos, em dezessete moedas diferentes. Saíram uns dois vírgula dois milhões de dólares, em dinheiro de verdade.
+
+O detalhe: o cofre não foi arrombado. A falha estava na porta por onde o preço entra. O aplicativo fez a conta certinha, só que com um número errado. Ele pausou as operações. O que não saiu ficou congelado, e a equipe afirma que pode recuperar.
+
+Lição: um empréstimo é tão seguro quanto o número que diz quanto vale a garantia. E fica a pergunta: quem confere esse preço antes de o dinheiro sair?
+
+Chave Pública: DeFi explicado, do zero.
