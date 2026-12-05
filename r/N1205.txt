@@ -1,0 +1,13 @@
+Imagine abrir o extrato, ver o seu saldo e o saque não sair. Foi o que aconteceu num cofre de cripto: cento e cinquenta e oito milhões de dólares, e só três mil duzentos e setenta livres para saque.
+
+Era um cofre de empréstimo da Sky, uma plataforma de cripto. As pessoas depositam uma moeda digital que vale um dólar, e ela é emprestada a outras pessoas em troca de juros.
+
+No banco é parecido: o seu depósito também vira empréstimo, mas uma parte fica guardada como reserva. Nesse cofre, quase tudo estava emprestado. E a regra era clara: sem dinheiro livre, quem quer sacar espera alguém pagar, porque o cofre não tem como cobrar a dívida antes.
+
+O detalhe que muda a leitura: quase metade de tudo o que foi emprestado, uns setenta e cinco milhões, estava com uma única empresa, de um dos cofundadores da Sky.
+
+Os saques voltaram a andar na segunda-feira, trinta de novembro, quando um grupo de investidores comprou moedas dessa empresa e uns sessenta e nove milhões pagaram a dívida dela no cofre. No mesmo dia, saíram cinquenta e quatro milhões em saques.
+
+Lição: o saldo mostra quanto é seu; o dinheiro livre mostra quanto pode sair na hora. E fica a pergunta: quando quase tudo está emprestado a poucos, de quem depende o saque de todos?
+
+Chave Pública: DeFi explicado, do zero.
