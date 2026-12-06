@@ -1,0 +1,13 @@
+No fim de novembro, uma pessoa perdeu cinquenta e um mil dólares em cripto. Ninguém roubou senha nenhuma: ela mesma copiou, colou e enviou para o golpista.
+
+Em cripto, cada carteira, o aplicativo onde a cripto fica, tem um endereço para receber: uma espécie de chave Pix gigante, com dezenas de letras e números. Como é comprido demais, a tela costuma mostrar só o começo e o fim.
+
+O golpista cria um endereço com o mesmo começo e o mesmo fim do que a pessoa costuma usar e faz aparecer no histórico dela uma transferência de valor zero. Pronto: o endereço falso fica ali, do lado do verdadeiro.
+
+É como o boleto falso: a mesma cara, só o meio trocado. Em dezembro do ano passado, alguém perdeu quase cinquenta milhões de dólares assim. Fez até um envio de teste para o endereço certo; uns vinte e seis minutos depois, mandou o resto para o falso do histórico.
+
+O detalhe que muda a leitura: a carteira não foi invadida, e a transferência de zero não tira nada. O perigo mora no copia e cola. A isca é comum: em doze meses, quase oito milhões de carteiras receberam uma. Cair é raro, mas sai caro: mil seiscentas e trinta e cinco vítimas.
+
+Lição: endereço parecido não é endereço igual, e histórico não é agenda de contatos. E fica a pergunta: num código tão comprido, quem olha o meio antes de enviar?
+
+Chave Pública: DeFi explicado, do zero.
