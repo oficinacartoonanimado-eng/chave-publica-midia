@@ -1,0 +1,13 @@
+Um cliente abre o aplicativo da corretora e vê o botão de empréstimo. O botão é da corretora, mas o dinheiro não sai dela. Em dezessete de novembro, numa só corretora americana, eram um bilhão e seiscentos e trinta milhões de dólares em empréstimos ativos assim.
+
+Funciona assim: o cliente deixa bitcoin de garantia no app. Por trás, a corretora leva essa garantia para um programa de computador que roda sozinho na internet, e o dólar digital vem de outras pessoas que depositaram. Esse programa é DeFi: finança feita por código.
+
+É como comprar passagem numa agência de viagem: quem vende é a agência, quem voa é a companhia aérea. No app, a vitrine é da corretora; o motor é outro.
+
+E se o motor falhar, quem responde? Em vinte e um de outubro, o Tesouro, o banco central e os reguladores da França propuseram à Comissão Europeia que a empresa autorizada responda por certos problemas quando leva o cliente ao DeFi sem checar antes.
+
+O detalhe que muda a leitura: é proposta, não lei. A Comissão Europeia tem até junho de dois mil e vinte e sete para publicar a revisão das regras. E quem critica diz que isso pode empurrar os europeus para o DeFi direto, com menos regras.
+
+Lição: o botão é de uma empresa, mas o cofre por trás pode ser de outra. E fica a pergunta: quando a vitrine é de um e o motor de outro, quem deveria responder?
+
+Chave Pública: DeFi explicado, do zero.
