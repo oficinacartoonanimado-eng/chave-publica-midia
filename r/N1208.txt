@@ -1,0 +1,11 @@
+Ninguém se reuniu, ninguém anunciou, e o juro mudou em doze segundos. No domingo, seis de dezembro, uma carteira tirou trezentos e cinquenta milhões de dólares digitais da Aave, um programa de empréstimo em cripto.
+
+No mesmo bloco, o dinheiro livre no cofre caiu de setecentos e setenta e dois para quatrocentos e vinte e dois milhões. E o juro de quem pega emprestado subiu de quatro vírgula dezoito para quatro vírgula cinquenta e quatro por cento ao ano.
+
+Aqui no Brasil, o juro básico é decidido por pessoas: o Copom, do Banco Central, se reúne oito vezes por ano. Nesse programa não tem reunião: uma fórmula, com regras votadas antes, recalcula o juro a cada operação. E a rede grava as operações em blocos, como páginas novas de um extrato, de doze em doze segundos.
+
+O detalhe que muda a leitura: a dívida ficou praticamente igual, perto de dois bilhões e seiscentos milhões. Só que, com menos dinheiro no cofre, a parte emprestada passou de setenta e sete para oitenta e seis por cento. É essa proporção que a fórmula olha. É como corrida de aplicativo em dia de chuva: pouco carro livre, corrida mais cara.
+
+Lição: em programas como esse, o juro não é anunciado; ele reage a quanto do cofre está emprestado. E fica a pergunta: o que parece mais previsível para você, o juro decidido em reunião ou o que muda sozinho a cada operação?
+
+Chave Pública: DeFi explicado, do zero.
