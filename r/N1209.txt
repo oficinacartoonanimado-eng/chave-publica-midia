@@ -1,0 +1,11 @@
+Um shopping com cem lojas, cada uma de um dono, e um quadro de luz só. Agora troque o shopping por uma rede de cripto. Na segunda, sete de dezembro, a Latitude, empresa que aluga servidores, tirou o painel do ar depois de um acesso indevido e mandou todos os clientes trocarem as senhas.
+
+Entre os clientes estavam computadores que votam para confirmar as transações da rede Solana. Uma estimativa contou cento e dois, com cerca de quinze por cento do voto. A medição ao vivo achou menos de dez por cento. E a rede não parou.
+
+Funciona assim: esses computadores votam em cada lote de transações, e o voto pesa conforme quanta moeda da rede está travada com cada um. A transação só vira definitiva quando uma maioria grande do peso vota.
+
+O detalhe que muda a leitura: dono diferente não quer dizer prédio diferente. Em doze de agosto, uma falha de rede em outro fornecedor derrubou de uma vez vinte e oito vírgula oito por cento do peso. Pela regra da época, acima de um terço a rede parava de confirmar. Em outubro a regra mudou, mas a lição ficou. Lembra do shopping? Cem donos, um quadro de luz.
+
+Lição: descentralizar não é só ter muitos donos; é eles não dependerem da mesma tomada. E fica a pergunta: numa rede que guarda dinheiro, quantos prédios diferentes seriam o bastante?
+
+Chave Pública: DeFi explicado, do zero.
