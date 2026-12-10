@@ -1,0 +1,11 @@
+Um aplicativo sem dono quer pôr pessoas para apertar o botão. Nesta semana, o comitê de tesouraria do Compound, um programa de empréstimo em cripto, propôs que a execução das decisões passe para o próprio comitê.
+
+Hoje funciona como uma assembleia de condomínio que se cumpre sozinha. Quem tem a moeda de voto do aplicativo vota direto no sistema dele, e o resultado é cumprido pelo próprio código, sem ninguém decidir se executa. Da proposta à execução, são cerca de sete dias.
+
+A proposta muda quem aperta o botão. No dia a dia, a votação vira uma enquete que não executa nada sozinha, e quem executa é um cofre de várias chaves: cinco assinaturas entre oito. A maior parte das mudanças cai para cerca de três dias, e, numa emergência, dá para reduzir um risco sem esperar votação.
+
+O detalhe que muda a leitura: a troca é provisória, mas sem data marcada para acabar, e só vale se os donos da moeda aprovarem no sistema de hoje. E esse voto também tem ponto fraco: em primeiro de dezembro, em outro aplicativo, passou a valer uma votação de só dezesseis contas, que entregou o controle de contratos a quem fez a proposta.
+
+Lição: todo aplicativo sem dono tem alguém, ou alguma regra, segurando o botão. E fica a pergunta: num aplicativo sem dono, quem você acha que deveria segurar o botão?
+
+Chave Pública: DeFi explicado, do zero.
