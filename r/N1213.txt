@@ -1,0 +1,19 @@
+Doze segundos. Na sexta à noite, foi o tempo que alguém levou para levar três quartos de um cofre de dólar digital, sem roubar senha nem chave.
+
+O cofre era da Hylo, um aplicativo de cripto. Saíram dele nove vírgula oitenta e seis milhões de fichas de dólar digital.
+
+Setenta e oito por cento, para ser exato, de tudo o que estava lá dentro.
+
+Como? Pense numa casa de câmbio que só atualiza a placa de tempos em tempos. O atacante mexeu no valor real, que subiu cerca de treze por cento, e a placa continuou mostrando o antigo.
+
+Aí ele vendia para o aplicativo pelo valor novo, mais alto, e pegava de volta pelo valor da placa, mais baixo, de novo e de novo.
+
+Para fazer isso em grande, foram onze operações com empréstimo-relâmpago: dinheiro emprestado e devolvido na mesma operação, sem garantia. O sistema aceitou tudo.
+
+Só que tem um detalhe: o risco da placa atrasada já tinha sido apontado numa auditoria em julho, e não foi corrigido a tempo.
+
+E a pausa veio treze minutos depois. O ataque anda na velocidade do programa. A pausa anda na velocidade de gente.
+
+No fim, fica isto: num sistema que funciona sozinho, uma cotação atrasada vira porta aberta. E fica a pergunta: quem confere a placa quando ninguém está olhando?
+
+Chave Pública: DeFi explicado, do zero.
