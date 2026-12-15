@@ -1,0 +1,15 @@
+Desde segunda, a corretora Kraken aceita bitcoin como garantia de empréstimo. Mas o dinheiro não sai dela.
+
+O empréstimo vem em dólar digital e tem teto: oitenta e quatro por cento do valor do bitcoin deixado.
+
+Funciona como um penhor: você deixa a joia, leva o dinheiro e, quando paga, pega a joia de volta. Aqui, a joia é o bitcoin.
+
+E quem empresta não é a corretora. É um programa automático, numa blockchain, uma rede pública. A corretora só faz a ponte, e diz que não controla esse programa.
+
+Só que tem uma diferença grande. No penhor comum, a joia fica guardada até o fim do prazo. Aqui, a garantia é conferida o tempo todo: se o bitcoin cai e a dívida fica grande demais perto do valor dele, parte do bitcoin é vendida, com desconto, para abater a dívida, sem perguntar.
+
+E para quem chegou aos oitenta e quatro por cento, uma queda de uns três vírgula quatro por cento no bitcoin já basta.
+
+No fim, fica isto: no empréstimo com cripto, a garantia não fica parada na gaveta. E fica a pergunta: o que muda quando a hora da venda é escolhida por um programa, e não por você?
+
+Chave Pública: DeFi explicado, do zero.
