@@ -1,0 +1,15 @@
+Um aparelhinho, tipo pendrive, é vendido para guardar a senha do bitcoin longe da internet. Mas, às vezes, cada pagamento deixava escapar um pedacinho dessa senha.
+
+Na terça, 15 de dezembro, a Ledger publicou o relatório da falha. Essa carteira física guarda a senha e só assina os pagamentos, sem mostrá-la.
+
+Só que toda assinatura usa um número sorteado, que vale uma vez só. E o sorteio tinha um defeito: o final do número saía sempre igual.
+
+É como se cada comprovante da maquininha trouxesse, escondido, um pedacinho da sua senha. Um comprovante sozinho não basta. Mas, juntando várias assinaturas da mesma conta, dá para montar a senha dela.
+
+Foram atingidos oito aplicativos do aparelho. No do bitcoin, só um tipo de conta. As palavras que recuperam a carteira inteira ficaram de fora. A empresa ligou cerca de um bitcoin a possível uso da falha.
+
+Agora, o que pesa de verdade. No aplicativo do bitcoin, o sorteio foi trocado em doze de novembro, mas o aviso público só veio em onze de dezembro. E assinatura fica gravada para sempre no registro público da rede: atualizar não apaga as pistas antigas. Por isso a empresa pediu aos afetados que levassem o saldo para contas novas.
+
+No fim: na segurança digital, o sorteio que ninguém vê vale tanto quanto a senha. E fica a pergunta: quem deveria conferir um sorteio feito dentro de um aparelho fechado?
+
+Chave Pública: DeFi explicado, do zero.
